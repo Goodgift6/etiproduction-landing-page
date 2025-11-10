@@ -1,6 +1,7 @@
 * {
   padding: 0;
   margin: 0;
+  box-sizing: border-box;
 }
 body {
   font-family: Verdana, Geneva, Tahoma, sans-serif;
@@ -149,8 +150,9 @@ body {
   flex-direction: column;
   justify-content: center;
   align-items: center;
-  padding: 0 100px;
+  padding: 0 10px;
   height: 100vh;
+  margin-top: 20px;
 }
 .contact-header h2 {
   color: blue;
@@ -165,16 +167,18 @@ body {
   font-weight: bold;
   font-size: 14px;
 }
-input,
-textarea {
+input {
   width: 100%;
-  padding: 10px;
+  padding: 20px 5px;
   margin-bottom: 10px;
-  border-color: rgb(124, 124, 124);
+  border-color: rgb(188, 187, 187);
+  border-radius: 8px;
 }
-
+input:focus {
+  outline: none;
+  border-color: antiquewhite;
+}
 @media (max-width: 936px) {
-  
   .about-us {
     flex-flow: column;
     padding-top: 50px;
@@ -186,13 +190,13 @@ textarea {
   .about-us p {
     font-size: 14px;
   }
-   .about-us h3 {
+  .about-us h3 {
     text-align: center;
   }
   .portfolio-cards {
     flex-flow: row wrap;
   }
-  .form-container{
+  .form-container {
     width: 100%;
   }
 }
@@ -224,7 +228,7 @@ textarea {
   .portfolio-cards {
     flex-flow: column;
   }
-  .form-container{
-    width: 100%;
+  .form-container {
+    width: 90%;
   }
 }
