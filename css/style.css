@@ -1,0 +1,229 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+body {
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 30px 100px;
+}
+.brand-name {
+  color: rgb(94, 28, 94);
+  font-size: 20px;
+}
+.nav-list {
+  display: flex;
+  gap: 30px;
+  justify-content: center;
+  align-items: center;
+  list-style: none;
+  font-size: 18px;
+  font-weight: 500;
+}
+.nav-items a {
+  text-decoration: none;
+}
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  height: 100vh;
+  color: white;
+  background: linear-gradient(
+      135deg,
+      rgba(75, 136, 48, 0.5),
+      rgba(164, 211, 144, 0.7)
+    ),
+    url("https://cdn.pixabay.com/photo/2019/07/14/16/27/pen-4337521_1280.jpg");
+  background-size: cover;
+  background-position: center;
+}
+.hero-section h2 {
+  font-size: 40px;
+}
+.hero-section p {
+  font-size: 20px;
+}
+.hero-section .btn {
+  padding: 10px 30px;
+  border: none;
+  border-radius: 30px;
+  color: white;
+  background-color: brown;
+  font-weight: 500;
+  font-size: 20px;
+  cursor: pointer;
+}
+.about-us {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  padding: 0 50px;
+}
+.about-us img {
+  width: 630px;
+  height: 430px;
+  border-radius: 20px;
+  object-fit: cover;
+}
+.about-us h3 {
+  font-size: 24px;
+  margin-bottom: 30px;
+  padding: 0 30px;
+  color: rgb(78, 78, 240);
+}
+.about-us p {
+  line-height: 2em;
+  padding: 0 30px;
+  color: rgb(154, 154, 153);
+  text-align: justify;
+}
+.portfolio {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+  min-height: 100vh;
+}
+.portfolio-header {
+  padding: 30px 0;
+  color: rgb(31, 31, 235);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.portfolio-cards {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 30px;
+}
+.card {
+  flex: 0 1 auto;
+  width: 350px;
+  box-shadow: 0 18px 24px rgba(0, 0, 0, 0.15);
+  border-radius: 20px;
+  padding-bottom: 20px;
+  overflow: hidden;
+}
+.card-image {
+  width: 400px;
+  height: auto;
+  margin-bottom: 10px;
+  object-fit: cover;
+}
+.card ul,
+.card p,
+.card h3 {
+  padding: 10px 20px;
+}
+.card h3 {
+  color: blue;
+}
+
+.card ul {
+  list-style: none;
+  display: flex;
+  gap: 10px;
+}
+.card li {
+  background-color: blue;
+  color: white;
+  padding: 10px 20px;
+  font-size: 10px;
+  border-radius: 30px;
+}
+.card p {
+  line-height: 2em;
+  color: rgb(136, 136, 136);
+}
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  padding: 0 100px;
+  height: 100vh;
+}
+.contact-header h2 {
+  color: blue;
+}
+
+.form-container {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 700px;
+  color: rgb(94, 94, 94);
+  font-weight: bold;
+  font-size: 14px;
+}
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-color: rgb(124, 124, 124);
+}
+
+@media (max-width: 936px) {
+  
+  .about-us {
+    flex-flow: column;
+    padding-top: 50px;
+  }
+  .about-us img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .about-us p {
+    font-size: 14px;
+  }
+   .about-us h3 {
+    text-align: center;
+  }
+  .portfolio-cards {
+    flex-flow: row wrap;
+  }
+  .form-container{
+    width: 100%;
+  }
+}
+@media (max-width: 576px) {
+  .navbar {
+    flex-flow: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .hero-section h2 {
+    font-size: 30px;
+  }
+  .hero-section p {
+    font-size: 15px;
+    text-align: center;
+  }
+  .about-us {
+    flex-flow: column;
+    padding-top: 50px;
+  }
+  .about-us img {
+    width: 100%;
+    margin-top: 20px;
+  }
+  .about-us p {
+    font-size: 14px;
+  }
+  .portfolio-cards {
+    flex-flow: column;
+  }
+  .form-container{
+    width: 100%;
+  }
+}
